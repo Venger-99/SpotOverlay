@@ -1,0 +1,43 @@
+﻿# Build output
+bin/
+obj/
+publish/
+Installer/
+artifacts/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Runtime configuration
+settings.json
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Compiled binaries and archives
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local secrets
+.env
+.env.*
